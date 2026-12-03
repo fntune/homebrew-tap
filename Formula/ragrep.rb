@@ -1,7 +1,6 @@
 class Ragrep < Formula
   desc "Hybrid-retrieval engine over named knowledge indexes"
   homepage "https://ragrep.cc"
-  version "0.1.1"
   license "MIT"
 
   on_macos do
