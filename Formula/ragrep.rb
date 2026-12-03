@@ -5,20 +5,20 @@ class Ragrep < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/fntune/ragrep/releases/download/v0.1.1/ragrep-aarch64-apple-darwin.tar.gz"
-      sha256 "b335e77e2d392946b10197ce32b3372ea5f6c640ec73e89dc8ac475d9471375f"
+      url "https://github.com/fntune/ragrep/releases/download/v0.1.2/ragrep-aarch64-apple-darwin.tar.gz"
+      sha256 "4fca8741d33be2a73157972ea528a1fcda6c304000263cf7978448798760b699"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/fntune/ragrep/releases/download/v0.1.1/ragrep-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "0bcb5d24a3ee6c771683196950cec51644443dd343562582a12c1719aa1eabf9"
+      url "https://github.com/fntune/ragrep/releases/download/v0.1.2/ragrep-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "6637253c17d04c17d1ca883fc9cd48c3b3d61f6242b677d78752df28ac5d73c4"
     end
 
     on_intel do
-      url "https://github.com/fntune/ragrep/releases/download/v0.1.1/ragrep-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "db402dcc96e772d32a049db6c5fc2d01bf2bf10390b8ba9a0bcab49fc4296207"
+      url "https://github.com/fntune/ragrep/releases/download/v0.1.2/ragrep-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "c898d59e667d248503c0144724bb2dea8b74d3b4151cef74f34fae8e82e12626"
     end
   end
 
